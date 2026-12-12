@@ -3,6 +3,7 @@
 Public Privacy Policy, Terms of Use and Support pages for the Ameen: Daily Quran Reflection iOS app, served with GitHub Pages.
 
 - `privacy/` — Privacy Policy (App Store Connect "Privacy Policy URL", in-app paywall link)
+- `privacy-android/` — Privacy Policy for the Android app (Google Play Console "Privacy policy" URL)
 - `terms/` — Terms of Use (paywall link, App Store description)
 - `support/` — Support page (App Store Connect "Support URL")
 
